@@ -250,7 +250,8 @@ body.menu-abierto{overflow:hidden}
 .postes i{display:block;width:18px;height:100%;background:linear-gradient(90deg,#8a909a,#f1f3f5 45%,#6c727c 70%,#c9ced5);position:relative;overflow:hidden;border-radius:2px}
 .postes i::after{content:"";position:absolute;left:0;right:0;top:0;height:40%;background:linear-gradient(180deg,transparent,rgba(255,255,255,.85),transparent);animation:poste 4s ease-in-out infinite;animation-delay:calc(var(--k,0)*.5s)}
 .postes i:nth-child(2)::after{animation-delay:.5s}.postes i:nth-child(3)::after{animation-delay:1s}.postes i:nth-child(4)::after{animation-delay:1.5s}.postes i:nth-child(5)::after{animation-delay:2s}.postes i:nth-child(6)::after{animation-delay:2.5s}
-.gigante{position:absolute;inset:0 0 auto 0;z-index:1;display:grid;padding:14px 20px 0;font:900 clamp(3rem,16vw,6.5rem)/.9 var(--f-disp);font-stretch:125%;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px rgba(12,13,15,.35);overflow:hidden;pointer-events:none}
+.marcas-pint{position:absolute;inset:0 0 auto 0;z-index:1;display:flex;align-items:center;gap:clamp(14px,3vw,22px);padding:22px 24px 0;pointer-events:none}
+.marcas-pint img{display:block;height:clamp(40px,12vw,56px);width:auto}
 .muestras{position:absolute;left:0;right:0;top:48%;z-index:1;overflow:hidden;height:56px}
 .muestras__t{display:flex;width:max-content;gap:10px;animation:marq 24s linear infinite}
 .muestras i{display:block;width:96px;height:56px;border-radius:10px;background:var(--c);border:1px solid var(--linea);flex:none}
@@ -515,7 +516,8 @@ body.listo .wa{opacity:1;transform:none;transition:opacity .5s,transform .5s var
   .bi--2 .card__tx{max-width:56%}
   .bi--5 .card__tx{max-width:60%;background:none}
   .bi--5 .card__fig--full::after{background:linear-gradient(90deg,rgba(12,13,15,.9) 25%,transparent 80%)}
-  .bi--6 .gigante{inset:0 0 auto auto;text-align:right;padding:14px 28px 0}
+  .bi--6 .marcas-pint{inset:0 0 auto auto;justify-content:flex-end;padding:24px 28px 0}
+  .bi--6 .marcas-pint img{height:clamp(46px,4.6vw,64px)}
   .bi--6 .muestras{top:auto;bottom:26px;left:46%}
   .bi--6 .card__tx{max-width:46%}
   .sistema__pin{padding-inline:max(40px,calc((100vw - 1240px)/2))}
